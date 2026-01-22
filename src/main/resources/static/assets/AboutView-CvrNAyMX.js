@@ -1,0 +1,1 @@
+import{d as t,c as s,a as o,o as a,_ as n}from"./index-BKyjDI_y.js";const _={class:"about"},c=t({__name:"AboutView",setup(r){return(p,e)=>(a(),s("div",_,[...e[0]||(e[0]=[o("h1",null,"关于我们",-1),o("p",null,"超市管理系统 V1.0",-1)])]))}}),l=n(c,[["__scopeId","data-v-462138d4"]]);export{l as default};

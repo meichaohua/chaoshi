@@ -1,0 +1,1 @@
+import{d as e,c as a,b as o,u as t,R as r,o as s,_ as c}from"./index-NLEbBhS5.js";const n={class:"product-manager"},_=e({__name:"ProductManager",setup(d){return(p,u)=>(s(),a("div",n,[o(t(r))]))}}),m=c(_,[["__scopeId","data-v-29574fa2"]]);export{m as default};
